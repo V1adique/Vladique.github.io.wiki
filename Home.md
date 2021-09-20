@@ -1,4 +1,4 @@
-## Лабораторная работа №1
+# Лабораторная работа №1
 
 ![](https://github.com/V1adique/Vladique.github.io/blob/main/lab1/6%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2.png?raw=true)
 
