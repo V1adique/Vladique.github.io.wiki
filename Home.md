@@ -7,3 +7,4 @@
 ## Class Diagram
 
 ![](https://github.com/V1adique/Vladique.github.io/blob/main/lab1/ClassDia.png?raw=true)
+[Код](https://github.com/V1adique/Vladique.github.io/blob/main/lab1/ClDia.txt)
