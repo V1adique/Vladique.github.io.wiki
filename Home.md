@@ -1,4 +1,4 @@
-# Лабораторная работа №1
+# Лабораторная работа №1,2,3
 
 ## 6 вопросов
 
@@ -19,3 +19,4 @@
 ## IDEF0
 
 Контекстная:
+![](https://github.com/V1adique/Vladique.github.io/blob/main/lab2/IDEF0.png?raw=true)
