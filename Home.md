@@ -13,3 +13,9 @@
 
 ## Usecase Diagram
 ![](https://github.com/V1adique/Vladique.github.io/blob/main/lab1/Dia.png?raw=true)
+
+# Лабораторная работа №2
+
+##IDEF0
+
+Контекстная:
